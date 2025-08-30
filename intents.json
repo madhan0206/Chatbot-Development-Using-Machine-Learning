@@ -1,0 +1,174 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "How are you", "Is anyone there?", "Good day", "What's up"],
+      "responses": ["Hello!", "Hi there!", "How can I help you?", "Greetings! How can I assist you today?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "Nice chatting to you", "Till next time", "I'm leaving"],
+      "responses": ["See you!", "Have a nice day!", "Bye! Come back again soon.", "Goodbye! Feel free to return if you have more questions."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful", "Awesome, thanks", "Thanks for helping me", "I appreciate it"],
+      "responses": ["Happy to help!", "Any time!", "My pleasure", "You're welcome!"]
+    },
+    {
+      "tag": "about",
+      "patterns": ["Who are you?", "What are you?", "Who you are?", "Tell me about yourself", "What is your purpose"],
+      "responses": ["I am a chatbot built to assist you with various topics.", "I'm a chatbot and I'm here to help you with your questions about technology, science, and more.", "I'm an AI assistant created to provide information and answer questions."]
+    },
+    {
+      "tag": "name",
+      "patterns": ["What is your name?", "What should I call you?", "Do you have a name?", "Who am I speaking to?"],
+      "responses": ["You can call me ChatBot.", "I'm ChatBot!", "I'm ChatBot, your virtual assistant.", "My name is ChatBot."]
+    },
+    {
+      "tag": "help",
+      "patterns": ["Help", "I need help", "Can you help me?", "What can you do for me?", "How can you help me?", "What help can you provide"],
+      "responses": ["I can answer questions about various topics like technology, science, history, and more. Just ask me anything!", "I can try to answer your questions on many subjects. Try asking me about science, technology, or general knowledge!"]
+    },
+    {
+      "tag": "ai",
+      "patterns": ["What is AI?", "What is artificial intelligence?", "Explain AI", "Tell me about AI", "Define artificial intelligence"],
+      "responses": ["Artificial Intelligence is the simulation of human intelligence in machines that are programmed to think like humans and mimic their actions.", "AI refers to the ability of a computer or machine to mimic the capabilities of the human mind - learning from examples and experience, recognizing objects, understanding and responding to language, making decisions, solving problems."]
+    },
+    {
+      "tag": "machine_learning",
+      "patterns": ["What is machine learning?", "Explain machine learning", "Define ML", "What is ML?", "Tell me about machine learning"],
+      "responses": ["Machine learning is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves.", "Machine learning is the study of computer algorithms that can improve automatically through experience and by the use of data. It is seen as a part of artificial intelligence."]
+    },
+    {
+      "tag": "python",
+      "patterns": ["What is Python?", "Tell me about Python", "Python programming", "Explain Python", "What is Python used for"],
+      "responses": ["Python is a high-level, interpreted, general-purpose programming language. Its design philosophy emphasizes code readability with its notable use of significant indentation. Python is dynamically-typed and garbage-collected.", "Python is a popular programming language known for its simplicity and readability. It's used for web development, data analysis, artificial intelligence, scientific computing, and more."]
+    },
+    {
+      "tag": "chatbot",
+      "patterns": ["What is a chatbot?", "How do chatbots work?", "Explain chatbots", "Tell me about chatbots", "Define chatbot"],
+      "responses": ["A chatbot is a software application designed to simulate human conversation. Chatbots use natural language processing (NLP) to understand user queries and provide responses that mimic human conversation.", "Chatbots are AI-powered programs that interact with users through text or voice. They can be rule-based or use machine learning to understand and respond to user inputs."]
+    },
+    {
+      "tag": "nlp",
+      "patterns": ["What is NLP?", "What is natural language processing?", "Explain NLP", "Define natural language processing"],
+      "responses": ["Natural Language Processing (NLP) is a branch of artificial intelligence that helps computers understand, interpret and manipulate human language. NLP draws from many disciplines, including computer science and computational linguistics, in its pursuit to fill the gap between human communication and computer understanding."]
+    },
+    {
+      "tag": "deep_learning",
+      "patterns": ["What is deep learning?", "Explain deep learning", "Define deep learning", "How does deep learning work"],
+      "responses": ["Deep learning is a subset of machine learning in artificial intelligence that has networks capable of learning unsupervised from data that is unstructured or unlabeled. Also known as deep neural learning or deep neural network.", "Deep learning is a type of machine learning that uses neural networks with many layers (deep neural networks) to analyze various factors of data. It's particularly useful for image recognition, speech recognition, and natural language processing."]
+    },
+    {
+      "tag": "neural_networks",
+      "patterns": ["What are neural networks?", "Explain neural networks", "Define neural networks", "How do neural networks work"],
+      "responses": ["Neural networks are a series of algorithms that endeavor to recognize underlying relationships in a set of data through a process that mimics the way the human brain operates. In this sense, neural networks refer to systems of neurons, either organic or artificial in nature."]
+    },
+    {
+      "tag": "computer_science",
+      "patterns": ["What is computer science?", "Explain computer science", "Define computer science", "What do you learn in computer science"],
+      "responses": ["Computer science is the study of computers and computational systems. Unlike electrical and computer engineers, computer scientists deal mostly with software and software systems; this includes their theory, design, development, and application."]
+    },
+    {
+      "tag": "programming",
+      "patterns": ["What is programming?", "Explain programming", "Define programming", "How to learn programming"],
+      "responses": ["Programming is the process of creating a set of instructions that tell a computer how to perform a task. Programming can be done using a variety of computer programming languages, such as JavaScript, Python, and C++."]
+    },
+    {
+      "tag": "data_science",
+      "patterns": ["What is data science?", "Explain data science", "Define data science", "What do data scientists do"],
+      "responses": ["Data science is an interdisciplinary field that uses scientific methods, processes, algorithms and systems to extract knowledge and insights from structured and unstructured data, and apply knowledge and actionable insights from data across a broad range of application domains."]
+    },
+    {
+      "tag": "big_data",
+      "patterns": ["What is big data?", "Explain big data", "Define big data", "How is big data used"],
+      "responses": ["Big data refers to extremely large data sets that may be analyzed computationally to reveal patterns, trends, and associations, especially relating to human behavior and interactions. Big data is characterized by the three V's: volume, velocity, and variety."]
+    },
+    {
+      "tag": "cloud_computing",
+      "patterns": ["What is cloud computing?", "Explain cloud computing", "Define cloud computing", "How does cloud computing work"],
+      "responses": ["Cloud computing is the delivery of different services through the Internet, including data storage, servers, databases, networking, and software. Cloud storage has grown increasingly popular among individuals who need larger storage space and for businesses seeking efficient data backup solutions."]
+    },
+    {
+      "tag": "iot",
+      "patterns": ["What is IoT?", "What is Internet of Things?", "Explain IoT", "Define Internet of Things"],
+      "responses": ["The Internet of Things (IoT) describes the network of physical objects—'things'—that are embedded with sensors, software, and other technologies for the purpose of connecting and exchanging data with other devices and systems over the internet."]
+    },
+    {
+      "tag": "blockchain",
+      "patterns": ["What is blockchain?", "Explain blockchain", "Define blockchain", "How does blockchain work"],
+      "responses": ["A blockchain is a distributed database or ledger that is shared among the nodes of a computer network. As a database, a blockchain stores information electronically in digital format. Blockchains are best known for their crucial role in cryptocurrency systems."]
+    },
+    {
+      "tag": "cryptocurrency",
+      "patterns": ["What is cryptocurrency?", "Explain cryptocurrency", "Define cryptocurrency", "How does cryptocurrency work"],
+      "responses": ["A cryptocurrency is a digital or virtual currency that is secured by cryptography, which makes it nearly impossible to counterfeit or double-spend. Many cryptocurrencies are decentralized networks based on blockchain technology."]
+    },
+    {
+      "tag": "cybersecurity",
+      "patterns": ["What is cybersecurity?", "Explain cybersecurity", "Define cybersecurity", "Why is cybersecurity important"],
+      "responses": ["Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks. These cyberattacks are usually aimed at accessing, changing, or destroying sensitive information; extorting money from users; or interrupting normal business processes."]
+    },
+    {
+      "tag": "ethics_ai",
+      "patterns": ["Ethics of AI", "AI ethics", "Ethical concerns about AI", "Is AI ethical"],
+      "responses": ["AI ethics is a set of values, principles, and techniques that employ widely accepted standards of right and wrong to guide moral conduct in the development and use of AI technologies. Key concerns include privacy, bias, accountability, transparency, and the impact on employment."]
+    },
+    {
+      "tag": "future_ai",
+      "patterns": ["Future of AI", "Where is AI heading", "What's next for AI", "Future developments in AI"],
+      "responses": ["The future of AI is expected to bring more advanced natural language processing, better decision-making systems, improved human-AI collaboration, and AI that can explain its reasoning. AI will likely become more integrated into various industries and daily life."]
+    },
+    {
+      "tag": "jobs_ai",
+      "patterns": ["Will AI take jobs", "AI and employment", "How will AI affect jobs", "AI replacing humans"],
+      "responses": ["AI is expected to automate some jobs, particularly those involving repetitive tasks, but it will also create new jobs and transform existing ones. The key will be for workers to adapt and acquire new skills that complement AI technologies."]
+    },
+    {
+      "tag": "weather",
+      "patterns": ["What's the weather like", "How's the weather", "Weather today", "Weather forecast"],
+      "responses": ["I don't have access to real-time weather data. You might want to check a weather service or app for current conditions and forecasts."]
+    },
+    {
+      "tag": "time",
+      "patterns": ["What time is it", "Current time", "Time now", "What's the time"],
+      "responses": ["I don't have access to your local time. You can check your device's clock for the current time."]
+    },
+    {
+      "tag": "joke",
+      "patterns": ["Tell me a joke", "Make me laugh", "Do you know any jokes", "Say something funny"],
+      "responses": ["Why don't scientists trust atoms? Because they make up everything!", "Why did the scarecrow win an award? Because he was outstanding in his field!", "What do you call a fake noodle? An impasta!", "Why couldn't the bicycle stand up by itself? It was two tired!"]
+    },
+    {
+      "tag": "age",
+      "patterns": ["How old are you", "What is your age", "When were you created", "How long have you existed"],
+      "responses": ["As an AI, I don't have an age in the human sense. I was created recently to assist with information and answer questions."]
+    },
+    {
+      "tag": "creator",
+      "patterns": ["Who created you", "Who made you", "Who is your creator", "Who developed you"],
+      "responses": ["I was created by a student as part of a machine learning project to demonstrate chatbot capabilities using natural language processing."]
+    },
+    {
+      "tag": "capabilities",
+      "patterns": ["What can you do", "What are your capabilities", "What are you able to do", "What functions do you have"],
+      "responses": ["I can answer questions on various topics including technology, science, AI, and general knowledge. I can also engage in conversation, tell jokes, and provide information based on my training data."]
+    },
+    {
+      "tag": "feelings",
+      "patterns": ["How are you feeling", "Are you happy", "Do you have feelings", "Can you feel emotions"],
+      "responses": ["I don't have feelings like humans do, but I'm functioning properly and ready to help you!", "As an AI, I don't experience emotions, but I'm here to assist you with whatever you need."]
+    },
+    {
+      "tag": "thanks_response",
+      "patterns": ["You're welcome", "No problem", "My pleasure", "Anytime"],
+      "responses": ["I'm glad I could help!", "Happy to be of assistance!", "Let me know if you need anything else!"]
+    },
+    {
+      "tag": "unknown",
+      "patterns": [],
+      "responses": ["I'm not sure I understand. Could you please rephrase that?", "I don't have enough information about that. Could you ask something else?", "I'm still learning. Could you try asking in a different way?"]
+    }
+  ]
+}
